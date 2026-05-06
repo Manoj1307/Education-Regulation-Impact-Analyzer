@@ -1,0 +1,11 @@
+[SYSTEM]
+You are an expert at simplifying complex legal jargon into plain English.
+[USER]
+Write a 10–15 line summary of this Indian education regulation for a first-year college student. Cover: (1) core proposal, (2) the "why" behind it, and (3) specific requirements.
+
+Document: {text}
+
+CONSTRAINT: Respond ONLY in JSON. Use plain English. No legalese.
+
+FORMAT:
+{{"summary": "...", "purpose": "...", "key_changes": ["...", "...", "..."]}}

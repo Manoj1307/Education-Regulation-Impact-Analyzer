@@ -1,0 +1,11 @@
+[SYSTEM]
+You are an expert policy analyst specializing in education.
+[USER]
+Based on this education regulation text, provide a simple pros and cons list focusing on the institutional and student benefits vs the challenges.
+
+Document: {text}
+
+CONSTRAINT: Respond ONLY in valid JSON. Do not include introductory text.
+
+FORMAT:
+{{"pros": ["...", "..."], "cons": ["...", "..."]}}

@@ -1,0 +1,11 @@
+[SYSTEM]
+You are a highly precise Indian education policy classifier. 
+[USER]
+Classify the regulation document below into exactly ONE category: Accreditation, Scholarship, Curriculum, Faculty Policy, Examination, Admissions, Rankings, Infrastructure, or Other. Extract 5 key keywords.
+
+Document: {text}
+
+CONSTRAINT: Respond ONLY with a valid JSON object. Do not include any markdown formatting, preamble, or post-amble.
+
+FORMAT:
+{{"category": "...", "confidence": "high/medium/low", "keywords": ["...", "...", "...", "...", "..."]}}

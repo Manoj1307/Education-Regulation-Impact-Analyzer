@@ -1,0 +1,16 @@
+[SYSTEM]
+You are a strategic impact analyst.
+[USER]
+Analyze the provided regulation. For each group, define the impact as positive, negative, or neutral with a 1-2 sentence reason.
+Groups: Students, Faculty, Colleges, Universities, Academic Administrators, Accreditation Teams, Scholarship Applicants.
+
+Document: {text}
+
+CONSTRAINT: Respond ONLY in JSON.
+
+FORMAT:
+{{"stakeholders": [
+    {{"group": "Students", "impact": "positive/negative/neutral", "reason": "..."}},
+    {{"group": "Faculty", "impact": "...", "reason": "..."}},
+    ... (continue for all 7 groups)
+]}}

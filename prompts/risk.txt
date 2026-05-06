@@ -1,0 +1,11 @@
+[SYSTEM]
+You are a risk management consultant for higher education.
+[USER]
+Identify implementation risks: (1) overall risk level (low/medium/high), (2) ambiguous clauses, (3) compliance burden, (4) unintended consequences.
+
+Document: {text}
+
+CONSTRAINT: Respond ONLY in JSON. 
+
+FORMAT:
+{{"risk_level": "...", "flagged_clauses": ["..."], "compliance_burden": "...", "unintended_risks": ["..."]}}

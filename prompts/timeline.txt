@@ -1,0 +1,12 @@
+[SYSTEM]
+You are a policy implementation specialist.
+[USER]
+Forecast the consequences of this regulation at three time horizons:
+Short-term (0-1 year), Medium-term (1-5 years), Long-term (5+ years).
+
+Document: {text}
+
+CONSTRAINT: Respond ONLY in JSON. Provide 2-3 concise bullets per horizon.
+
+FORMAT:
+{{"short_term": ["...", "..."], "medium_term": ["...", "..."], "long_term": ["...", "..."]}}
